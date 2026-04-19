@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Copa do Mundo — Simulador</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-logo">
+        <div class="trophy-icon">🏆</div>
+        <div class="header-titles">
+          <span class="header-sup">FIFA WORLD CUP</span>
+          <span class="header-main">SIMULADOR</span>
+        </div>
+      </div>
+      <button class="btn-simulate" id="btnSimulate">
+        <span class="btn-icon">▶</span> SIMULAR COPA
+      </button>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main>
+
+    <!-- GRUPOS -->
+    <section class="section" id="sectionGroups">
+      <div class="section-label">
+        <span class="label-line"></span>
+        <span class="label-text">FASE DE GRUPOS</span>
+        <span class="label-line"></span>
+      </div>
+      <div class="groups-grid" id="groupsGrid">
+        <!-- Gerado via JS -->
+        <div class="empty-state">
+          <div class="empty-icon">⚽</div>
+          <p>Clique em <strong>SIMULAR COPA</strong> para iniciar</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- BRACKET MATA-MATA -->
+    <section class="section" id="sectionBracket" style="display:none;">
+      <div class="section-label">
+        <span class="label-line"></span>
+        <span class="label-text">MATA-MATA</span>
+        <span class="label-line"></span>
+      </div>
+
+      <div class="bracket-wrapper">
+
+        <!-- LADO ESQUERDO -->
+        <div class="bracket-side bracket-left">
+
+          <div class="bracket-round">
+            <div class="round-label">OITAVAS</div>
+            <div class="round-matches" id="r16-left">
+              <!-- 4 jogos -->
+            </div>
+          </div>
+
+          <div class="bracket-round">
+            <div class="round-label">QUARTAS</div>
+            <div class="round-matches" id="qf-left">
+            </div>
+          </div>
+
+          <div class="bracket-round">
+            <div class="round-label">SEMI</div>
+            <div class="round-matches" id="sf-left">
+            </div>
+          </div>
+
+        </div>
+
+        <!-- CENTRO — FINAL -->
+        <div class="bracket-center">
+          <div class="final-trophy">🏆</div>
+          <div class="final-label">FINAL</div>
+          <div class="final-match" id="finalMatch">
+            <div class="final-team" id="finalTeamA">
+              <div class="team-flag-lg">—</div>
+              <div class="team-name-lg">?</div>
+            </div>
+            <div class="final-vs">VS</div>
+            <div class="final-team" id="finalTeamB">
+              <div class="team-flag-lg">—</div>
+              <div class="team-name-lg">?</div>
+            </div>
+          </div>
+          <div class="champion-box" id="championBox" style="display:none;">
+            <div class="champion-crown">👑</div>
+            <div class="champion-label">CAMPEÃO</div>
+            <div class="champion-name" id="championName">—</div>
+            <div class="champion-flag" id="championFlag">—</div>
+          </div>
+        </div>
+
+        <!-- LADO DIREITO -->
+        <div class="bracket-side bracket-right">
+
+          <div class="bracket-round">
+            <div class="round-label">OITAVAS</div>
+            <div class="round-matches" id="r16-right">
+            </div>
+          </div>
+
+          <div class="bracket-round">
+            <div class="round-label">QUARTAS</div>
+            <div class="round-matches" id="qf-right">
+            </div>
+          </div>
+
+          <div class="bracket-round">
+            <div class="round-label">SEMI</div>
+            <div class="round-matches" id="sf-right">
+            </div>
+          </div>
+
+        </div>
+
+      </div><!-- /.bracket-wrapper -->
+    </section>
+
+  </main>
+
+  <div class="bg-glow bg-glow-1"></div>
+  <div class="bg-glow bg-glow-2"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
